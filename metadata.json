@@ -1,0 +1,6 @@
+{
+  "name": "ليلة ٢٠٢٧ — هدية رأس السنة",
+  "description": "تجربة تفاعلية رومانسية خطوة بخطوة للاحتفاء بحبيبتك مع بداية العام الجديد، مع إمكانية تخصيص كل تفصيل ومشاركة الرابط.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
